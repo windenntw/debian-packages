@@ -4,9 +4,16 @@ IFS=$'\n\t'
 set -x
 
 SCRIPT_DIR=$(cd "$(dirname "$0")" && pwd)
-UPSTREAM_URL="https://edgedl.me.gvt1.com/edgedl/release2/j0qc3/antigravity/stable/2.8.0-6733682917113856/linux-x64/Antigravity%20IDE.tar.gz"
-VERSION="2.8.0"
-REVISION="2"
+UPDATE_URL="https://antigravity-ide-auto-updater-974169037036.us-central1.run.app/api/update/linux-x64/stable/latest"
+UPDATE_JSON=$(curl -fsSL "${UPDATE_URL}")
+RAW_URL=$(printf '%s' "${UPDATE_JSON}" | jq -r '.url // empty')
+UPSTREAM_URL=${RAW_URL// /%20}
+VERSION=$(printf '%s' "${UPSTREAM_URL}" | sed -n 's|.*/stable/\([0-9][0-9.]*\)-[^/]*/.*|\1|p')
+if [ -z "${VERSION}" ] || [ -z "${UPSTREAM_URL}" ]; then
+    echo "Failed to parse release metadata from ${UPDATE_URL}" >&2
+    exit 1
+fi
+REVISION="1"
 DEB_VERSION="${VERSION}-${REVISION}"
 DATE=$(LC_ALL=C date -R)
 

@@ -4,9 +4,16 @@ IFS=$'\n\t'
 set -x
 
 SCRIPT_DIR=$(cd "$(dirname "$0")" && pwd)
-UPSTREAM_URL="https://storage.googleapis.com/antigravity-public/antigravity-hub/2.34.0-5887025308631040/linux-x64/Antigravity.tar.gz"
-VERSION="2.34.0"
-REVISION="2"
+RELEASES_URL="https://antigravity-hub-auto-updater-974169037036.us-central1.run.app/releases"
+RELEASES_JSON=$(curl -fsSL "${RELEASES_URL}")
+VERSION=$(printf '%s' "${RELEASES_JSON}" | jq -r '.[0].version // empty')
+EXECUTION_ID=$(printf '%s' "${RELEASES_JSON}" | jq -r '.[0].execution_id // empty')
+if [ -z "${VERSION}" ] || [ -z "${EXECUTION_ID}" ]; then
+    echo "Failed to parse release metadata from ${RELEASES_URL}" >&2
+    exit 1
+fi
+UPSTREAM_URL="https://storage.googleapis.com/antigravity-public/antigravity-hub/${VERSION}-${EXECUTION_ID}/linux-x64/Antigravity.tar.gz"
+REVISION="1"
 DEB_VERSION="${VERSION}-${REVISION}"
 DATE=$(LC_ALL=C date -R)
 
