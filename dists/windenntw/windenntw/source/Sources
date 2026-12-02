@@ -2,7 +2,7 @@ Package: google-antigravity-app
 Format: 3.0 (quilt)
 Binary: google-antigravity-app
 Architecture: amd64
-Version: 2.34.0-2
+Version: 2.37.0-1
 Maintainer: windenntw <windenntw@gmail.com>
 Standards-Version: 4.6.2
 Build-Depends: debhelper-compat (= 13)
@@ -10,27 +10,27 @@ Directory: dists/windenntw/windenntw/source
 Package-List:
  google-antigravity-app deb devel optional arch=amd64
 Files:
- 77367f0d1a03ac81a081da92fa77b5ce 918 google-antigravity-app_2.34.0-2.dsc
- 67c9bee4cfbf63ada12eb111ee35d59d 116 google-antigravity-app_2.34.0.orig.tar.xz
- 7ff8de367158291ddce20683184058b3 245792 google-antigravity-app_2.34.0-2.debian.tar.xz
+ 4522957f2ef86de66bc77f86928b07a4 918 google-antigravity-app_2.37.0-1.dsc
+ 67c9bee4cfbf63ada12eb111ee35d59d 116 google-antigravity-app_2.37.0.orig.tar.xz
+ 1040e06f5d72097ce751ab578fe19eef 245784 google-antigravity-app_2.37.0-1.debian.tar.xz
 Checksums-Sha1:
- be79244731b07282e2154f32f2b98cafcc36e5cb 918 google-antigravity-app_2.34.0-2.dsc
- f0ae0f853b571fc4a392d574cbec58a760ba1bba 116 google-antigravity-app_2.34.0.orig.tar.xz
- 85f6b1b1eff125fc3da14750f8171c5f14957f49 245792 google-antigravity-app_2.34.0-2.debian.tar.xz
+ d159aeeb432416fd12802dec821e4f58ad7b9aad 918 google-antigravity-app_2.37.0-1.dsc
+ f0ae0f853b571fc4a392d574cbec58a760ba1bba 116 google-antigravity-app_2.37.0.orig.tar.xz
+ 5045b584e0f8bed7e5a06b1999e94e90f1c11e44 245784 google-antigravity-app_2.37.0-1.debian.tar.xz
 Checksums-Sha256:
- e48e5c6c75ce1f434ea1f382599430d447bffc8959250b118fefe68d417aba14 918 google-antigravity-app_2.34.0-2.dsc
- 83bdfcdb94f595ba525eb869997187e9898d4201cd3c7655a19da71e7d59c125 116 google-antigravity-app_2.34.0.orig.tar.xz
- 9cb04f38f5fec799d9cc58430107719d92608e8533c51b64b2d8e5850a8edb04 245792 google-antigravity-app_2.34.0-2.debian.tar.xz
+ 37f6e7481c0a9b4eb85e96b5d7725c2ad44fec5cb08d0a513599dc0654e1576d 918 google-antigravity-app_2.37.0-1.dsc
+ 83bdfcdb94f595ba525eb869997187e9898d4201cd3c7655a19da71e7d59c125 116 google-antigravity-app_2.37.0.orig.tar.xz
+ dfca1001fa4de4928b9f24425b70892c08a05c374dc943486d33ab8d7e57fa36 245784 google-antigravity-app_2.37.0-1.debian.tar.xz
 Checksums-Sha512:
- 63d1610b6a7f03a79c592770b51d1adeb2f75fb0a5bcbb8164a72eb76a29c5f2084bd1c0c2de0edcf24b56d52655959b10d8078b3f10fc662f1e607df6bf0cc0 918 google-antigravity-app_2.34.0-2.dsc
- 5888d49229b8f49b9deaf1399dbd3d9bd727918fb904d3e4db8c65d4575f3e199c436b580034bc2e97100ecb090f53b566d558c666c13d34bb6e683487f83e13 116 google-antigravity-app_2.34.0.orig.tar.xz
- 7aac88e59326bcff1be7b284ed9c87d5c9422ab94b86053eaa55cd3e6b5de9c42deb103d4c93b8724e50c426e0d7fbe87c127deb71ff55fb7d1d5f2740afcec3 245792 google-antigravity-app_2.34.0-2.debian.tar.xz
+ 518f664442af7f80dd2b13bb29bf657eab9f23f7f9b59b43f6c08d74391075a9b4bb5e130a2e2643c5abcfee7bbf8387185e9792b76e9a8859719426eb9431be 918 google-antigravity-app_2.37.0-1.dsc
+ 5888d49229b8f49b9deaf1399dbd3d9bd727918fb904d3e4db8c65d4575f3e199c436b580034bc2e97100ecb090f53b566d558c666c13d34bb6e683487f83e13 116 google-antigravity-app_2.37.0.orig.tar.xz
+ c1db522272b88534cfad5e97b7909b555cc42a278bb6825693d84fa8b888742b5bc4bfc293a2d9d3c5ca4581b73a8edbd6d4072a55c98d67930436664f2dc049 245784 google-antigravity-app_2.37.0-1.debian.tar.xz
 
 Package: google-antigravity-cli
 Format: 3.0 (quilt)
 Binary: google-antigravity-cli
 Architecture: amd64
-Version: 1.5.14-2
+Version: 1.5.22-1
 Maintainer: windenntw <windenntw@gmail.com>
 Standards-Version: 4.6.2
 Build-Depends: debhelper-compat (= 13)
@@ -38,27 +38,27 @@ Directory: dists/windenntw/windenntw/source
 Package-List:
  google-antigravity-cli deb devel optional arch=amd64
 Files:
- 277def13988a8d40ed11395e3172a667 918 google-antigravity-cli_1.5.14-2.dsc
- 67c9bee4cfbf63ada12eb111ee35d59d 116 google-antigravity-cli_1.5.14.orig.tar.xz
- 7bdc6510825e521bfd569281b0cf4989 577120 google-antigravity-cli_1.5.14-2.debian.tar.xz
+ 9d8154ba15f49b57559edcc6f79469af 918 google-antigravity-cli_1.5.22-1.dsc
+ 67c9bee4cfbf63ada12eb111ee35d59d 116 google-antigravity-cli_1.5.22.orig.tar.xz
+ db5b7a463da524a8810019a48308ae54 577116 google-antigravity-cli_1.5.22-1.debian.tar.xz
 Checksums-Sha1:
- a903f7814aa1afbbb1050a329d5d07290df4995e 918 google-antigravity-cli_1.5.14-2.dsc
- f0ae0f853b571fc4a392d574cbec58a760ba1bba 116 google-antigravity-cli_1.5.14.orig.tar.xz
- 6f03ee3cfe72359d348386357a1e528a980d0100 577120 google-antigravity-cli_1.5.14-2.debian.tar.xz
+ c80132c3fe56372062a0715b9f651ac95380e27d 918 google-antigravity-cli_1.5.22-1.dsc
+ f0ae0f853b571fc4a392d574cbec58a760ba1bba 116 google-antigravity-cli_1.5.22.orig.tar.xz
+ e80c47d77c23c023f08682c93579cb881bbf859b 577116 google-antigravity-cli_1.5.22-1.debian.tar.xz
 Checksums-Sha256:
- acbbebba4409cba2dae73a7f4812a2f25200f99ae6466f5393434a2fb0ae1908 918 google-antigravity-cli_1.5.14-2.dsc
- 83bdfcdb94f595ba525eb869997187e9898d4201cd3c7655a19da71e7d59c125 116 google-antigravity-cli_1.5.14.orig.tar.xz
- c2dd96055b2d936017bbd7292c2633e428e8bbcf45af8d6839ae5044a6e4ecbb 577120 google-antigravity-cli_1.5.14-2.debian.tar.xz
+ 9c7c84436b5eb4a084f6837f79d1f1a4c07341c7330b22f05a6f4d166f4b829e 918 google-antigravity-cli_1.5.22-1.dsc
+ 83bdfcdb94f595ba525eb869997187e9898d4201cd3c7655a19da71e7d59c125 116 google-antigravity-cli_1.5.22.orig.tar.xz
+ 011efa4fe68a3964335b10b36e59e78ff86cf32dbd492528f9c7232743d5ce44 577116 google-antigravity-cli_1.5.22-1.debian.tar.xz
 Checksums-Sha512:
- e5f2075d307afbcf0b80fed411c9c40fa5b20d10a7343ea514bebf81ea5d630097aaf51a908049189acd4718d67e50cd8776f4ad277fb0a3e13f8f8189b210e6 918 google-antigravity-cli_1.5.14-2.dsc
- 5888d49229b8f49b9deaf1399dbd3d9bd727918fb904d3e4db8c65d4575f3e199c436b580034bc2e97100ecb090f53b566d558c666c13d34bb6e683487f83e13 116 google-antigravity-cli_1.5.14.orig.tar.xz
- 0c5f44fea56cb31168606598ff1288c495c1d500fca163741c854490358ff9326c5090b2ee4f54a0c4c000283e0b5ba5e2961fb02d91749363e827e57ad965dd 577120 google-antigravity-cli_1.5.14-2.debian.tar.xz
+ e274556bc67a1e7aa3b8c5fea5d3e3512cb8f5b660f700cbad117f876147910b8ea18d37c0fba635da8052cc2671b0a70da9e00b0ed2aacbeaf4cd8c4eff4bb7 918 google-antigravity-cli_1.5.22-1.dsc
+ 5888d49229b8f49b9deaf1399dbd3d9bd727918fb904d3e4db8c65d4575f3e199c436b580034bc2e97100ecb090f53b566d558c666c13d34bb6e683487f83e13 116 google-antigravity-cli_1.5.22.orig.tar.xz
+ 94c040e198c1ea2f19cb8ccc599d6af7b9d87862a32929a3a044ba903421d0f08112ee6138e1321d93d308eafbc10eac656e15a13bd1786b8f20652e27ba8174 577116 google-antigravity-cli_1.5.22-1.debian.tar.xz
 
 Package: google-antigravity-ide
 Format: 3.0 (quilt)
 Binary: google-antigravity-ide
 Architecture: amd64
-Version: 2.8.0-2
+Version: 2.9.0-1
 Maintainer: windenntw <windenntw@gmail.com>
 Standards-Version: 4.6.2
 Build-Depends: debhelper-compat (= 13)
@@ -66,21 +66,21 @@ Directory: dists/windenntw/windenntw/source
 Package-List:
  google-antigravity-ide deb devel optional arch=amd64
 Files:
- ab60de2fafc13b1910c1d3388432d018 911 google-antigravity-ide_2.8.0-2.dsc
- 67c9bee4cfbf63ada12eb111ee35d59d 116 google-antigravity-ide_2.8.0.orig.tar.xz
- 7f9e4e362b79c46bcfaea9e794c6a742 705684 google-antigravity-ide_2.8.0-2.debian.tar.xz
+ 7ea2ae21663438f2ce1aa637967896a1 911 google-antigravity-ide_2.9.0-1.dsc
+ 67c9bee4cfbf63ada12eb111ee35d59d 116 google-antigravity-ide_2.9.0.orig.tar.xz
+ a1ae9c5aa0fea8f8794fe8289b3b37e8 705668 google-antigravity-ide_2.9.0-1.debian.tar.xz
 Checksums-Sha1:
- d584347b889bfe516e6236c021ce7340ca755bd3 911 google-antigravity-ide_2.8.0-2.dsc
- f0ae0f853b571fc4a392d574cbec58a760ba1bba 116 google-antigravity-ide_2.8.0.orig.tar.xz
- cf1659f52f1d15ebf72695ae6c8d937e6f44e4eb 705684 google-antigravity-ide_2.8.0-2.debian.tar.xz
+ 428e266b875ff76eaae5932255c357ec6f7be69e 911 google-antigravity-ide_2.9.0-1.dsc
+ f0ae0f853b571fc4a392d574cbec58a760ba1bba 116 google-antigravity-ide_2.9.0.orig.tar.xz
+ 529f237d128630c6f482a25963ba74794cefaf21 705668 google-antigravity-ide_2.9.0-1.debian.tar.xz
 Checksums-Sha256:
- f86425c59dbd840f517b5e6e479f446877214d1fa1118949f46e02ac913e186d 911 google-antigravity-ide_2.8.0-2.dsc
- 83bdfcdb94f595ba525eb869997187e9898d4201cd3c7655a19da71e7d59c125 116 google-antigravity-ide_2.8.0.orig.tar.xz
- 50f8ad56c37684eaaf7c3986f71504a10333e65f7d090702980de48566c865cf 705684 google-antigravity-ide_2.8.0-2.debian.tar.xz
+ afd8e55795ac9909860d7846165ac129cee8b90b1a846cf8301ecae44aa8449b 911 google-antigravity-ide_2.9.0-1.dsc
+ 83bdfcdb94f595ba525eb869997187e9898d4201cd3c7655a19da71e7d59c125 116 google-antigravity-ide_2.9.0.orig.tar.xz
+ 3b32a4b53bf901f20c5dc37eaf273f0dec2f81dc99f74b320c623e916dd89d68 705668 google-antigravity-ide_2.9.0-1.debian.tar.xz
 Checksums-Sha512:
- c9e710eb817f42c93c7664e34484ec329786bc4c54ad9787008f72f6b83e32ad9bb3304cd8c4493cf546ff997235036679a37ce25dfdcac315032c00d3c29581 911 google-antigravity-ide_2.8.0-2.dsc
- 5888d49229b8f49b9deaf1399dbd3d9bd727918fb904d3e4db8c65d4575f3e199c436b580034bc2e97100ecb090f53b566d558c666c13d34bb6e683487f83e13 116 google-antigravity-ide_2.8.0.orig.tar.xz
- d06b00e0dacf3934faa548c411f09c6eee17e3c2a5f1511d9ecdd85c03af2c82e720f115fa1cc1f976503083d200224b5ce51c79b0e824cc8f20f02b42490227 705684 google-antigravity-ide_2.8.0-2.debian.tar.xz
+ 7a37b965696ed2948e45f83751329a9b7c1cf9c4399583340a25fd6723d2228f1795db378a310255e7a6f6eae2b48e2c9804f474b2d08d10fbadfc3bdd3b830f 911 google-antigravity-ide_2.9.0-1.dsc
+ 5888d49229b8f49b9deaf1399dbd3d9bd727918fb904d3e4db8c65d4575f3e199c436b580034bc2e97100ecb090f53b566d558c666c13d34bb6e683487f83e13 116 google-antigravity-ide_2.9.0.orig.tar.xz
+ c9577b157088692afcfc565deceac4ce52239f4882c5f3d490caf97f2b7d44fe823f799cc568ef4738a4cda84c71c481be46085c0a7fc330d06d7407e4c978ae 705668 google-antigravity-ide_2.9.0-1.debian.tar.xz
 
 Package: hdfmonkey
 Format: 3.0 (native)

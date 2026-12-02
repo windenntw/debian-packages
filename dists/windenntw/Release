@@ -1,32 +1,32 @@
 Architectures: amd64
 Codename: windenntw
 Components: windenntw
-Date: Mon, 23 Nov 2026 15:10:08 +0000
+Date: Wed, 02 Dec 2026 19:33:44 +0000
 Description: windenntw Debian Packages
 Label: windenntw
 Origin: windenntw
 Suite: windenntw
 MD5Sum:
- 964d95957a30f955791642d331285f9e              192 Release
- d74f73a15114ab27bc0d300e2adc1250            11147 windenntw/binary-amd64/Packages
- 953834027bef97b16e36b59c9551b986             4504 windenntw/binary-amd64/Packages.gz
- 3dea1c4c5d29021294c9fb3c60370b6f             9366 windenntw/source/Sources
- 43e0f53018be0855d9e547f300d4378a             3077 windenntw/source/Sources.gz
+ f4bda84bd7e1af8152dd47cf044077c5              192 Release
+ ce9530c66ff822d4370eb9f3983bb952            11147 windenntw/binary-amd64/Packages
+ 5edc222bae945a6820d3788a47be3648             4509 windenntw/binary-amd64/Packages.gz
+ e32d7892ae44fb8516b7589b6ce3700d             9366 windenntw/source/Sources
+ 08a9f45098d663ca6bb183b676554206             3076 windenntw/source/Sources.gz
 SHA1:
- 94a68f9c7e2fe7d2b9a6909809b9358722f84b57              192 Release
- 08f957e6e098497f0e2f258417c9968ea8a962b9            11147 windenntw/binary-amd64/Packages
- 41132fca00424044cc0d6f101e17fccbcecb06ea             4504 windenntw/binary-amd64/Packages.gz
- 1b31791d9032a8d5ed91fc4c520c68709ace1e35             9366 windenntw/source/Sources
- a6adaac69c5b44bc799cea7881f8a758f5779199             3077 windenntw/source/Sources.gz
+ 8c95843d3a2713b439611b3c5e0594afa943acf0              192 Release
+ f83e8074a8928c40628463a4a939370aa0e4f425            11147 windenntw/binary-amd64/Packages
+ c973a9a3007cc89f16e80628c02a808bf1e17191             4509 windenntw/binary-amd64/Packages.gz
+ 214fefebe960f47db7b49370d5f7792a1986eb1c             9366 windenntw/source/Sources
+ bab9d706b47f43f6e730f886b69508f5f27c54f6             3076 windenntw/source/Sources.gz
 SHA256:
- b91427859020c889d6e423120af5cdc35e4b815f6e7a9a55cfce3d1f9e445464              192 Release
- 05ab5ee476685d6d44d5b858c7bc256850b8642e6e1a93bb0dae74cfd92d534a            11147 windenntw/binary-amd64/Packages
- 739bd8afc1fed62aa9a6f09d0d9d1183aad7ebdef16f5e44644c0e329e733828             4504 windenntw/binary-amd64/Packages.gz
- e4951097b43a7ab7a813532f2dd94d89c893d0397ae15aacd89f6dae512ff3b4             9366 windenntw/source/Sources
- eb42e799c0e682ea40f9cc7c4b286e0973d021173c90b098a3059099dd4145aa             3077 windenntw/source/Sources.gz
+ eca79610c91dfdbeeb5b022380283891e47669e34f24d7d9c93091e253d52628              192 Release
+ 5ce1e27d8aab50100b262ee1964dc7e83505673b80fc817a3f79bea0655258b9            11147 windenntw/binary-amd64/Packages
+ db8b6b0c0cfa8ec7f916c6eeac82d37d543bf40719e631dc94147c88d3737720             4509 windenntw/binary-amd64/Packages.gz
+ 7f19e993a18da65e8fbfb4edad3029364248d2951b9bd22fec9be51ad8ff67c1             9366 windenntw/source/Sources
+ 479756b37df48173a8fd5d0f6820b9a9a1e217eaa631d61c26fdeb480e153a63             3076 windenntw/source/Sources.gz
 SHA512:
- 89bf87e4d9798384b9bd3f096527aa5bf3256d29d18359bca41f51f3538e36740299f2f2e23df1685446b702b1ee3ca81ba8827ef128082aa4ba0977c4d11cbd              192 Release
- c4bf778dc9a4a641021743752397aacf820aff6560b922adb0d616f2e8fa0b5a9dc0c7d0ce2593463bf9cf35445a556538e0e7c5b96070ef2762335dfc03c610            11147 windenntw/binary-amd64/Packages
- 8ce076af78b74c03a6282f7173289d5624ba33b7dcaff5d505628a4e2c1ac624e43fe736d4941b98a327d0212ef588691ee2f274e8cb229085f316550a967ab1             4504 windenntw/binary-amd64/Packages.gz
- d924693129383c3d46039afaa23318b121a555432242c9190ba23e66481d25c59668b6b39b72ec9107d943111b64bba2945ab1c63ee0c43a3bf22244da824658             9366 windenntw/source/Sources
- 8e8e46ecf0d9663c5fd0befcfd390a09fca3f61bffda245481ef44657d18b2de36b7700d4686914d4c2ff9619e007a3ae7cc08b6546044c227b6de7bd7e519db             3077 windenntw/source/Sources.gz
+ f50b0da703c4c8cfd89f499aba35742d20a04b9c420f5b074c5c1d0ccec026a1d4e3264afed2fc17d7c7c1fec63a855f13bcf714d0fa2986a7899bd53fb3dc59              192 Release
+ ad82648818dbdb6ce6c6926611a2b0aed7aa681e389ae08ad246b0136d974684690eac52871a498e095ca5fd04f16061d8c97046c1c67fa1116bf72d292941fb            11147 windenntw/binary-amd64/Packages
+ c7bea86433e488ddf9ebe161b057491a4ac16e6b99aa8784224e610dbf1d70b8502b6e7766a5acbee7ba459d5fbcc37a91acf7bddc7a3d77d50ee72f23066ed3             4509 windenntw/binary-amd64/Packages.gz
+ 9c16b5aa1e4b99fa2df78a88b82ee0ef9a382115bfd515de9d336950231e16b8d4c775e4d3b00a2a374983fe680ac5f82d6434abdbfae4a147534c88a4f7f50d             9366 windenntw/source/Sources
+ 3c4c3bac1b163104cefaed9a6130bc739bda532a2f57d920023710d95eaec3087178677f392481111c8028e75b82bf079e44268da3a8aa96733d46ddc574bd06             3076 windenntw/source/Sources.gz
