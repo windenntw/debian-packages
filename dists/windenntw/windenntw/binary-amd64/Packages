@@ -35,43 +35,43 @@ Description: Bartman m68k-amiga-elf toolchain for Amiga
 
 Package: google-antigravity-app
 Architecture: amd64
-Version: 2.37.0-1
+Version: 2.39.0-1
 Maintainer: windenntw <windenntw@gmail.com>
 Depends: curl, ca-certificates
-Filename: dists/windenntw/windenntw/binary-amd64/google-antigravity-app_2.37.0-1_amd64.deb
-Size: 245856
-MD5sum: 360d7390c161a65e4adcf060787d7911
-SHA1: 18b738b797c243ce56405f9b30a453f856688118
-SHA256: 920f237ad39f74d101891bf2a78ca2f938f1503ef2db17b7dff05ae81e9f8642
-SHA512: f3e6c61a4ed6ee5892651c865214ab78c2aa0dcf38be7cf8cf18395241bfbe22bfab9f97ad13d4b8107a5a46f7f8d3eec5b7c21a74830536003bfec31764220d
+Filename: dists/windenntw/windenntw/binary-amd64/google-antigravity-app_2.39.0-1_amd64.deb
+Size: 245860
+MD5sum: db68ebacad269c1b6b87718a632b3e85
+SHA1: 5780c7ff58b293f2f9c0589c51a71265d6395c28
+SHA256: 2b89d77ea212f6f272155019bd3c9cd639fc6edf64be00e7a58c2194ff9c272b
+SHA512: 3b96a3737ee1563be700e57f83713e94eb6890447a9ce9a972d7a2fa164e6c34cb44a926c92a4d08b0bf712a0f6950a4f63fbbe88581eb6925d93efc6c561c38
 Description: Antigravity App from Google (installer).
  Downloads and installs Antigravity App from Google during package installation.
 
 Package: google-antigravity-cli
 Architecture: amd64
-Version: 1.5.22-1
+Version: 1.5.29-1
 Maintainer: windenntw <windenntw@gmail.com>
 Depends: curl, ca-certificates
-Filename: dists/windenntw/windenntw/binary-amd64/google-antigravity-cli_1.5.22-1_amd64.deb
+Filename: dists/windenntw/windenntw/binary-amd64/google-antigravity-cli_1.5.29-1_amd64.deb
 Size: 577204
-MD5sum: 0c18ae3ac1ca89ab9954e197e347c80b
-SHA1: 6494190f26786531a7008673387226d660d389a1
-SHA256: 35eb8cf65603a6758ee1651bf1cfe1b5fe78236969433054d5c6f6c8159b8a3c
-SHA512: c532270634c5271b7cc392487bd36d261bd2e83e92db51ba8cd6c984e23e7c2641e872fd28bc137ad4ab19e539614cead66bf9706e49d425c395cd3a7a17168a
+MD5sum: 59bcc2be997fab9e37d902812ff50ee6
+SHA1: 76a27f8b3ddc60e6749813378276d3e5a2953785
+SHA256: bce0366f0e2332d522f4edf4838088adeab9689ce6e6443c7e3107d5f1b1cbac
+SHA512: 0578b7f54dca9e43bd6b3e53bfda36f9ec3a0fcacb4227c277a9f308b3b3cab690f6946ddb5ce36accefc90ca9519077e606067501b5d132c441550cfac572d3
 Description: Antigravity CLI from Google (installer).
  Downloads and installs Antigravity CLI (agy) from Google during package installation.
 
 Package: google-antigravity-ide
 Architecture: amd64
-Version: 2.9.0-1
+Version: 2.10.0-1
 Maintainer: windenntw <windenntw@gmail.com>
 Depends: curl, ca-certificates
-Filename: dists/windenntw/windenntw/binary-amd64/google-antigravity-ide_2.9.0-1_amd64.deb
+Filename: dists/windenntw/windenntw/binary-amd64/google-antigravity-ide_2.10.0-1_amd64.deb
 Size: 705760
-MD5sum: a3be81c6276a672ff1c64ca3f328f755
-SHA1: f2b00b33f9efecb6cf1271d80de25bbd91a8c619
-SHA256: 0cf5178205ede66e2fd615c7fcaaf83719bd3d23d88126a35b26ed11e6d80747
-SHA512: 1b2ee3fddabfd7c7b09069b5c4a62d30b33e80e596708ac1e424ffe5934023046326e470f4014a6daf75b0322ba19c4eb1cbb3df2c7f38656e9b4a24d0e216a2
+MD5sum: 319586a0ad6ba5e8c3cca2065d565479
+SHA1: 9d15cbd154d9668dd3e5375095f79fe57619b459
+SHA256: 21c52eb037540c7e91cdb81e2de330ae84ed054f62d7fce3979a93af665ea79f
+SHA512: c3dd727eb71928da248413f007bb3bd1be3d8664abba9ee528dba55ec8436e6e92b29de40625c1af9cb8823554c394d3a05d55d5e5fac555252fc902e9f4a237
 Description: Antigravity IDE from Google (installer).
  Downloads and installs Antigravity IDE from Google during package installation.
 
@@ -113,17 +113,17 @@ Description: A Swiss Army Knife for working with FAT partitions on Spectrum emul
 
 Package: ollama
 Architecture: amd64
-Version: 0.40.17-1
+Version: 0.40.22-1
 Maintainer: windenntw <windenntw@gmail.com>
 Depends: curl, ca-certificates, zstd
 Recommends: pciutils
 Suggests: nvidia-driver | cuda-drivers
-Filename: dists/windenntw/windenntw/binary-amd64/ollama_0.40.17-1_amd64.deb
-Size: 80308
-MD5sum: fcad2896bba43703d2a8a57b1be2779c
-SHA1: 5905f2f8d51015a5028ffb88311fd9cd0d09c589
-SHA256: 274842270c4c359cd01e1d083f5e1467abc3fd44a7da7b444ee2c107373ac8ab
-SHA512: f2beff3953728c06e3cde9bf75ac1dec28a2ac0d98386d56f7a4640827ce7ba9e9600bd99b5cf45c554bb6178d81f98fb562b5fe6f6c70fa0610c4d80e67e8a7
+Filename: dists/windenntw/windenntw/binary-amd64/ollama_0.40.22-1_amd64.deb
+Size: 80304
+MD5sum: a729f89c325dcbff6e6abce336d7bf51
+SHA1: 3836b7301ac1684ea9484aea37363f4ce72a4ed0
+SHA256: b26d9db25a2d50c1862f613d8b4b3dda88d86ad2b9bad0906099a99e89fe8bf4
+SHA512: 6b5206b60a74face3d4920dfa9d7152c2383a6108ce067ec6f792ff369d78cce447a8cac5c911835c879c63b54f9b720aae24f9bd5c4bf68e693a77188f4234b
 Description: Ollama - get up and running with large language models (installer).
  Downloads and installs Ollama during package installation, configures the
  ollama system user and systemd service, and installs AMD ROCm libraries
